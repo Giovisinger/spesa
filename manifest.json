@@ -1,0 +1,45 @@
+{
+ "name": "Lista della spesa",
+ "short_name": "Spesa",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#1f6f4a",
+ "theme_color": "#1f6f4a",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ],
+ "shortcuts": [
+  {
+   "name": "Aggiungi",
+   "url": "./?a=add",
+   "icons": [
+    {
+     "src": "icon-add.png",
+     "sizes": "192x192",
+     "type": "image/png"
+    }
+   ]
+  },
+  {
+   "name": "Fai la spesa",
+   "url": "./?a=spesa",
+   "icons": [
+    {
+     "src": "icon-shop.png",
+     "sizes": "192x192",
+     "type": "image/png"
+    }
+   ]
+  }
+ ]
+}
